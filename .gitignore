@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+logs/
+*.log
+.env
+data/raw/
+# health and analytics outputs
+health/
+analytics/backtests/
+repo_status_*.txt
+app_logging/*.csv
+paper_trades_ALL.csv
+bundle/*.csv
+support_bundle_*.zip
+atm_bot_skeleton.zip

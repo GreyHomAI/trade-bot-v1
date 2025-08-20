@@ -1,0 +1,14 @@
+pandas>=2.2
+numpy>=1.26
+requests>=2.31
+python-dotenv>=1.0
+pytz>=2024.1
+pydantic>=2.7
+# Broker / optional
+kiteconnect>=5.0.0
+pyotp>=2.9.0
+selenium>=4.20.0
+# Scheduling (if you use it)
+APScheduler>=3.10.4
+# Logging helpers (optional)
+orjson>=3.10.7
